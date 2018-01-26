@@ -1,0 +1,105 @@
+# Chatbot API
+
+### Chatbot
+
+#### Request
+
+- endpoint: GET /api/genieAnswer
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| question | what did you do today? | string | true |
+| history | ["what did you do today?", ... , ] | string array(5) | optional |
+
+#### Response
+
+> Success
+
+- status code: 200
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| answer | I did programming | string | true |
+| answer | {0(positive), 1(neutral), 2(negative)} | int | optional |
+
+> Fail
+
+| Key | Value | Type |
+|:---:|:-----:|:----:|
+| statusCode | 400 | int |
+| message | bad request | string |
+
+> Fail cases(will be added)
+
+- 400: BAD_REQUEST
+
+### Change weapons or execute orders 
+
+#### Request
+
+- endpoint: GET /api/genieAction
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| order | Genie, please change the weapon | string | true |
+
+#### Response
+
+> Success (will be changed)
+
+- status code: 200
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| orderResponse | *(Tentative) | *(Tentative) | true |
+
+> Fail
+
+| Key | Value | Type |
+|:---:|:-----:|:----:|
+| statusCode | 400 | int |
+| message | bad request | string |
+
+> Fail cases(will be added)
+
+- 400: BAD_REQUEST
+
+
+### Search strategies 
+
+#### Request
+
+- endpoint: GET /api/genieSearch
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| searchOrder | Genie, please search how to pass this stage | string | true |
+
+#### Response
+
+> Success (will be changed)
+
+- status code: 200
+- body
+
+| Key | Value | Type | Essential |
+|:---:|:-----:|:----:|:---------:|
+| searchOrderResponse | *(Tentative) | string | true |
+
+> Fail
+
+| Key | Value | Type |
+|:---:|:-----:|:----:|
+| statusCode | 400 | int |
+| message | bad request | string |
+
+> Fail cases(will be added)
+
+- 400: BAD_REQUEST
+
+.
