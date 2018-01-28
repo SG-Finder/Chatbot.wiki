@@ -4,7 +4,7 @@
 
 #### Request
 
-- endpoint: GET /api/genieAnswer
+- endpoint: GET /api/genie_answer
 - body
 
 | Key | Value | Type | Essential |
@@ -22,13 +22,13 @@
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
 | answer | I did programming | string | true |
-| answer | {0(positive), 1(neutral), 2(negative)} | int | optional |
+| emotion | {0(positive), 1(neutral), 2(negative)} | int | optional |
 
 > Fail
 
 | Key | Value | Type |
 |:---:|:-----:|:----:|
-| statusCode | 400 | int |
+| status_code | 400 | int |
 | message | bad request | string |
 
 > Fail cases(will be added)
@@ -39,7 +39,7 @@
 
 #### Request
 
-- endpoint: GET /api/genieAction
+- endpoint: GET /api/genie_action
 - body
 
 | Key | Value | Type | Essential |
@@ -55,13 +55,13 @@
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
-| orderResponse | *(Tentative) | *(Tentative) | true |
+| order_response | *(Tentative) | *(Tentative) | true |
 
 > Fail
 
 | Key | Value | Type |
 |:---:|:-----:|:----:|
-| statusCode | 400 | int |
+| status_code | 400 | int |
 | message | bad request | string |
 
 > Fail cases(will be added)
@@ -73,12 +73,12 @@
 
 #### Request
 
-- endpoint: GET /api/genieSearch
+- endpoint: GET /api/genie_search
 - body
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
-| searchOrder | Genie, please search how to pass this stage | string | true |
+| search_order | Genie, please search how to pass this stage | string | true |
 
 #### Response
 
@@ -89,13 +89,13 @@
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
-| searchOrderResponse | *(Tentative) | string | true |
+| search_order_response | *(Tentative) | string | true |
 
 > Fail
 
 | Key | Value | Type |
 |:---:|:-----:|:----:|
-| statusCode | 400 | int |
+| status_code | 400 | int |
 | message | bad request | string |
 
 > Fail cases(will be added)
