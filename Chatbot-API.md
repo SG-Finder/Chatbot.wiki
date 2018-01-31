@@ -5,11 +5,11 @@
 #### Request
 
 - endpoint: GET /api/genie_answer
-- body
+- parameters
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
-| question | what did you do today? | string | true |
+| user_message | what did you do today? | string | true |
 | history | ["what did you do today?", ... , ] | string array(5) | optional |
 
 #### Response
@@ -17,11 +17,10 @@
 > Success
 
 - status code: 200
-- body
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
-| answer | I did programming | string | true |
+| genie_message | I did programming | string | true |
 | emotion | {0(positive), 1(neutral), 2(negative)} | int | optional |
 
 > Fail
@@ -40,7 +39,7 @@
 #### Request
 
 - endpoint: GET /api/genie_action
-- body
+- parameters
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
@@ -51,7 +50,6 @@
 > Success (will be changed)
 
 - status code: 200
-- body
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
@@ -74,7 +72,7 @@
 #### Request
 
 - endpoint: GET /api/genie_search
-- body
+- parameters
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
@@ -85,7 +83,6 @@
 > Success (will be changed)
 
 - status code: 200
-- body
 
 | Key | Value | Type | Essential |
 |:---:|:-----:|:----:|:---------:|
